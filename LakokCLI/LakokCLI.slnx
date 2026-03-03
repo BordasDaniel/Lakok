@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../LakokCLI.Tests/LakokCLI.Tests.csproj" Id="1ce6978c-6108-46f5-a060-578204744e7c" />
+  <Project Path="../LakokWPFF/LakokWPFF.csproj" Id="86a1745f-0f79-44ce-a789-0dfaf350fae2" />
+  <Project Path="LakokCLI.csproj" />
+</Solution>
